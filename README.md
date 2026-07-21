@@ -1,41 +1,37 @@
 # Nova Wallet
 
-A modern, secure, non-custodial EVM wallet built with Flutter.
+A secure, modern, and non-custodial EVM wallet built with Flutter.
 
-## Features
+## Supported Networks
 
 - Ethereum
 - BNB Smart Chain
 - Polygon
 - Arbitrum
+- Optimism
 - Base
 - Avalanche
-- ERC-20
-- Secure Storage
-- Biometric Login
-- WalletConnect (Coming Soon)
 
-## Roadmap
+## Planned Features
 
-### v0.1.0
-- Project Setup
-- Clean Architecture
-- Theme
-- Routing
-
-### v0.2.0
 - Create Wallet
 - Import Wallet
+- Multi Wallet
+- ERC-20 Support
+- WalletConnect
+- NFT Support
+- Swap
+- Biometric Authentication
+- Secure Storage
 
-### v0.3.0
-- Dashboard
+## Architecture
 
-### v0.4.0
-- Send & Receive
+- Flutter
+- Riverpod
+- Clean Architecture
+- Repository Pattern
+- Secure Storage
 
-### v0.5.0
-- ERC20 Support
+## Status
 
-## License
-
-MIT
+🚧 Under Development
